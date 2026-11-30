@@ -1,0 +1,45 @@
+{
+  "statsLore": {
+    "hp": [
+      "§7HP Base: §f%value%",
+      "§7Determina a vida máxima."
+    ],
+    "attack": [
+      "§7Ataque Físico: §f%value%",
+      "§7Aumenta o dano físico."
+    ],
+    "defense": [
+      "§7Defesa Física: §f%value%",
+      "§7Reduz o dano físico recebido."
+    ],
+    "spAtk": [
+      "§7Sp. Attack: §f%value%",
+      "§7Aumenta o dano especial."
+    ],
+    "spDef": [
+      "§7Sp. Defense: §f%value%",
+      "§7Reduz o dano especial recebido."
+    ],
+    "speed": [
+      "§7Velocidade: §f%value%",
+      "§7Determina quem ataca primeiro."
+    ]
+  },
+  "breedingLore": {
+    "eggGroups": [
+      "§7Egg Groups: §f%value%"
+    ],
+    "eggSteps": [
+      "§7Passos: §f%value% (%cycles% ciclos)"
+    ],
+    "weight": [
+      "§7Peso: §f%value% kg"
+    ],
+    "height": [
+      "§7Altura: §f%value% m"
+    ],
+    "catchRate": [
+      "§7Taxa de Captura: §f%value%"
+    ]
+  }
+}

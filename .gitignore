@@ -1,0 +1,18 @@
+# Pixelmon base (~427 MB) excede o limite de 100 MB por arquivo do GitHub normal.
+# Mantenha ele localmente nesta pasta (ou publique o .zip completo em Releases / Git LFS).
+mods/Pixelmon-1.16.5-9.1.13-universal.jar
+
+# Arquivos temporarios de execucao / logs
+logs/
+crash-reports/
+saves/
+screenshots/
+.world-host-cache/
+gl_pipeline.dat
+pixel.dat
+pixelc.dat
+usercache.json
+usernamecache.json
+*.log
+/*.zip
+/*.mrpack

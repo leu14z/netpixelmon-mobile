@@ -1,0 +1,33 @@
+
+[filters]
+	#Aplica modo reduzido/repouso também para Bosses quando longe de todos os jogadores.
+	freezeBosses = true
+	#Aplica modo reduzido/repouso também para Lendários/Míticos quando longe de todos os jogadores.
+	freezeLegendaries = true
+	#Aplica modo reduzido/repouso também para Shinies quando longe de todos os jogadores.
+	freezeShinies = true
+	#Lista de espécies (ex: ["pikachu", "eevee"]) que ficam 100% ativas em qualquer distância.
+	excludedSpecies = []
+
+[lod_zones]
+	#Ativa ou desativa a otimização dinâmica por distância/visibilidade dos Pokémon.
+	enabled = true
+	#Distância em blocos onde os Pokémon ficam 100% ativos (movimentos, ações e animações completas).
+	#Range: 8 ~ 128
+	nearFullAiDistance = 28
+	#Distância máxima (em blocos) para modo reduzido. Acima disso, ninguém está vendo e entra em repouso total.
+	#Range: 16 ~ 256
+	reducedAiDistance = 64
+	#No modo reduzido (longe), executa a IA apenas 1 vez a cada N ticks (ex: 5 = ~80% menos CPU).
+	#Range: 2 ~ 40
+	reducedAiTickInterval = 5
+	#Intervalo em ticks para recalcular se algum player se aproximou/afastou (escalonado por entidade).
+	#Range: 2 ~ 60
+	lodRecheckIntervalTicks = 10
+	#Remove goals de movimento quando o Pokémon entra em repouso total e restaura automaticamente ao aproximar.
+	stripGoalsInSleep = true
+	#Desativa empurrão físico (pushEntities) nos modos reduzido e repouso para eliminar lag de colisão.
+	disablePushWhenNotNear = true
+	#Mantém Pokémon voadores no ar parados flutuando em repouso em vez de caírem enquanto ninguém vê.
+	hoverAirSpawnsInSleep = true
+

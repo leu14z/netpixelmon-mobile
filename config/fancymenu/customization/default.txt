@@ -1,0 +1,331 @@
+type = menu
+
+customization-meta {
+  identifier = net.minecraft.client.gui.screen.MainMenuScreen
+  randomgroup = 1
+  renderorder = foreground
+  randommode = false
+  randomonlyfirsttime = false
+}
+
+customization {
+  path = config/fancymenu/assets/background.png
+  action = texturizebackground
+}
+
+customization {
+  action = setscale
+  scale = 3
+}
+
+customization {
+  baseheight = 720
+  action = autoscale
+  basewidth = 1280
+}
+
+customization {
+  keepaspectratio = true
+  action = backgroundoptions
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_accessibility_button%
+  action = hidebutton
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_options_button%
+  action = hidebutton
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_options_button%
+  orientation = mid-right
+  x = -163
+  action = movebutton
+  y = -108
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_quit_button%
+  action = hidebutton
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_quit_button%
+  orientation = element
+  orientation_element = f74af326-a9d0-4021-861d-9427ae975c031781276113353
+  x = 0
+  action = movebutton
+  y = 1
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_quit_button%
+  width = 75
+  action = resizebutton
+  height = 167
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_language_button%
+  action = hidebutton
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_singleplayer_button%
+  action = hidebutton
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_singleplayer_button%
+  orientation = mid-centered
+  x = -280
+  action = movebutton
+  y = -107
+}
+
+customization {
+  identifier = %id=button_compatibility_id:forge_titlescreen_mods_button%
+  action = hidebutton
+}
+
+customization {
+  identifier = %id=button_compatibility_id:forge_titlescreen_mods_button%
+  orientation = top-left
+  x = 85
+  action = movebutton
+  y = 10
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_realms_button%
+  action = hidebutton
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_multiplayer_button%
+  action = hidebutton
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_multiplayer_button%
+  orientation = element
+  orientation_element = a42cf12b-a441-4c4c-abd8-f1b878dc9d671781276094261
+  x = 3
+  action = movebutton
+  y = 2
+}
+
+customization {
+  identifier = %id=button_compatibility_id:mc_titlescreen_multiplayer_button%
+  width = 71
+  action = resizebutton
+  height = 166
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  x = 79
+  width = 268
+  action = deep_customization_element:title_screen_forge_top
+  actionid = d3cd9166-feb5-4b85-ac1a-d154cb83ff4b1781275874727
+  y = 4
+  height = 19
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  x = 2
+  width = 108
+  action = deep_customization_element:title_screen_branding
+  actionid = 401fbb59-6343-4899-91f4-b367c3b300d91781275874734
+  y = 198
+  height = 40
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  x = 198
+  width = 228
+  action = deep_customization_element:title_screen_forge_copyright
+  actionid = 7fdde852-11da-45ec-8051-53ebee85a5431781275874734
+  y = 220
+  height = 9
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  x = 316
+  width = 13
+  action = deep_customization_element:title_screen_realms_notification
+  actionid = c8e85e31-61da-438e-8b66-8aff2c838b9f1781275874734
+  y = 160
+  height = 13
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  x = 76
+  width = 274
+  action = deep_customization_element:title_screen_logo
+  actionid = 1ba37276-8584-40a6-88a7-a081cbbd28cb1781275874734
+  y = 30
+  height = 52
+}
+
+customization {
+  orientation = original
+  splash_color = #ffff00
+  hidden = true
+  x = 0
+  width = 60
+  splash_rotation = -20
+  action = deep_customization_element:title_screen_splash
+  actionid = 4fa988ec-fa92-4fc7-b887-c09ddd7a045f1781275874734
+  y = 0
+  height = 30
+}
+
+customization {
+  orientation = mid-centered
+  restartbackgroundanimations = true
+  buttonaction = openlink;https://netpixelmon.com.br/category/vips%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/assets/s1.png
+  label = 
+  loopbackgroundanimations = true
+  hoverlabel = 
+  x = -194
+  width = 77
+  action = addbutton
+  actionid = 668fd68d-d878-4992-84c9-134d7e954b911781405233811
+  y = -82
+  backgroundnormal = config/fancymenu/assets/b1.png
+  height = 170
+}
+
+customization {
+  orientation = mid-centered
+  restartbackgroundanimations = true
+  buttonaction = openlink;https://discord.gg/W8qsNJYkPN%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/assets/s2.png
+  label = 
+  loopbackgroundanimations = true
+  hoverlabel = 
+  x = -117
+  width = 77
+  action = addbutton
+  actionid = 890fa730-49db-42ec-ae71-d72b5a1f88e91781405485884
+  y = -82
+  backgroundnormal = config/fancymenu/assets/b2.png
+  height = 170
+}
+
+customization {
+  orientation = mid-centered
+  restartbackgroundanimations = true
+  buttonaction = joinserver;jogar.netpixelmon.com.br%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/assets/s3.png
+  label = 
+  loopbackgroundanimations = true
+  hoverlabel = 
+  x = -40
+  width = 77
+  action = addbutton
+  actionid = 5017e269-c2cf-4051-b3f8-4b5c03a36b1c1781405516367
+  y = -82
+  backgroundnormal = config/fancymenu/assets/b3.png
+  height = 170
+}
+
+customization {
+  orientation = mid-centered
+  restartbackgroundanimations = true
+  buttonaction = opengui;net.minecraft.client.gui.screen.MultiplayerScreen%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/assets/s4.png
+  label = 
+  loopbackgroundanimations = true
+  hoverlabel = 
+  x = 37
+  width = 77
+  action = addbutton
+  actionid = 808e0d9d-91e8-4140-87e6-5a34fb5066bb1781405577379
+  y = -83
+  backgroundnormal = config/fancymenu/assets/b4.png
+  height = 170
+}
+
+customization {
+  orientation = mid-centered
+  restartbackgroundanimations = true
+  buttonaction = quitgame%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/assets/s5.png
+  label = 
+  loopbackgroundanimations = true
+  hoverlabel = 
+  x = 114
+  width = 77
+  action = addbutton
+  actionid = ee33e027-41d1-4832-b38e-6ed8fcbb95011781405622529
+  y = -83
+  backgroundnormal = config/fancymenu/assets/b5.png
+  height = 170
+}
+
+customization {
+  orientation = mid-centered
+  restartbackgroundanimations = true
+  buttonaction = opengui;net.minecraft.client.gui.screen.OptionsScreen%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/assets/setting2.png
+  label = 
+  loopbackgroundanimations = true
+  hoverlabel = 
+  x = 178
+  width = 12
+  action = addbutton
+  actionid = 04615dd4-14f6-470b-b9b6-82990126b1161781405857491
+  y = -105
+  backgroundnormal = config/fancymenu/assets/setting1.png
+  height = 12
+}
+
+customization {
+  orientation = mid-centered
+  restartbackgroundanimations = true
+  buttonaction = opengui;net.minecraft.client.gui.screen.OptionsScreen%btnaction_splitter_fm%opengui;net.minecraftforge.fml.client.gui.screen.ModListScreen%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/assets/box2.png
+  label = 
+  loopbackgroundanimations = true
+  hoverlabel = 
+  x = 162
+  width = 12
+  action = addbutton
+  actionid = 69d58b79-0d29-4245-8164-982750a8f0c61781406081780
+  y = -105
+  backgroundnormal = config/fancymenu/assets/box1.png
+  height = 12
+}
+
+customization {
+  orientation = mid-centered
+  restartbackgroundanimations = true
+  buttonaction = opengui;net.minecraft.client.gui.screen.WorldSelectionScreen%btnaction_splitter_fm%
+  backgroundhovered = config/fancymenu/assets/control2.png
+  label = 
+  loopbackgroundanimations = true
+  hoverlabel = 
+  x = 145
+  width = 12
+  action = addbutton
+  actionid = 87aed9d4-4a46-40ff-9ecb-7bf7f635600c1788307560501
+  y = -105
+  backgroundnormal = config/fancymenu/assets/control1.png
+  height = 12
+}
+

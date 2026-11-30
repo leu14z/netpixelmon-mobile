@@ -1,0 +1,94 @@
+{
+  "entries": [
+    {
+      "id": "breed_blocks",
+      "title": "Blocos de Breed (Reproducao)",
+      "iconItem": "minecraft:hay_block",
+      "subtitle": "Guia de cerca 9x9 e tabela traduzida",
+      "lines": [
+        "No Pixelmon, o cruzamento de Pokemons depende dos blocos dentro da area 9x9 do Rancho.",
+        "• Cada bloco possui uma pontuacao de 1 a 4.",
+        "• Quanto maior a soma dos pontos dos tipos no cercado, mais rapido nascem os ovos.",
+        "• Clique no botao abaixo para abrir a tabela completa por Tipo Elemental!"
+      ]
+    },
+    {
+      "id": "breed_items",
+      "title": "Itens e Regras de Breeding",
+      "iconItem": "minecraft:string",
+      "subtitle": "Destiny Knot, Everstone e Power Items",
+      "lines": [
+        "• Destiny Knot: passa 5 IVs garantidos dos pais para o filhote.",
+        "• Everstone: passa 100% da Nature do pai/mae que estiver segurando.",
+        "• Power Items (Bracer, Lens, Anklet, etc.): garantem heranca de 1 IV especifico.",
+        "• Ditto: cruza com qualquer Pokemon que nao seja do grupo Undiscovered.",
+        "• A femea (ou o nao-Ditto) define a especie do ovo; o macho pode passar Egg Moves."
+      ]
+    },
+    {
+      "id": "commands",
+      "title": "Comandos do NetPixelmon",
+      "iconItem": "minecraft:command_block",
+      "subtitle": "Atalhos principais do servidor",
+      "lines": [
+        "• /wiki [pokemon] [forma] — Abre o Celular Rotom Wiki.",
+        "• Tecla [K] — Atalho rapido para abrir a Wiki a qualquer momento.",
+        "• /hunt — Exibe as cacadas diarias com recompensas e Pokecoins.",
+        "• /ah — Mercado de jogadores para comprar e vender itens/Pokemons.",
+        "• /rtp — Teleporte aleatorio para explorar biomas novos.",
+        "• /home e /spawn — Navegacao rapida pelo mapa."
+      ]
+    },
+    {
+      "id": "pokecoins",
+      "title": "Como Conseguir Pokecoins",
+      "iconItem": "minecraft:gold_ingot",
+      "subtitle": "Dicas de economia no servidor",
+      "lines": [
+        "• Derrote Pokemons selvagens, chefes (Bosses) e treinadores NPCs.",
+        "• Conclua as missoes diarias do comando /hunt.",
+        "• Venca lideres de Ginasio do servidor.",
+        "• Venda Pokemons competitivos, drops raros ou itens no /ah."
+      ]
+    },
+    {
+      "id": "fosseis_berries",
+      "title": "Fosseis, Apricorns e Berries",
+      "iconItem": "minecraft:sweet_berries",
+      "subtitle": "Cultivo e ressurreicao no Pixelmon",
+      "lines": [
+        "• Fosseis sao encontrados minerando em camadas profundas ou oceanos e limpos na Fossil Cleaner.",
+        "• Depois de limpo, coloque na Fossil Machine com uma Pokebola para ressuscitar o Pokemon.",
+        "• Berries reduzem EVs ou dao efeitos em batalha — plante e colha na sua base!",
+        "• Apricorns cozidas na fornalha servem para fabricar Tampas de Pokebolas."
+      ]
+    },
+    {
+      "id": "vips_vantagens",
+      "title": "VIPs \u0026 Comandos Extras",
+      "iconItem": "minecraft:diamond",
+      "subtitle": "Beneficios nos servidores Cyan e Orange",
+      "lines": [
+        "Planos disponiveis na loja oficial (netpixelmon.com.br):",
+        "• VIP Great / VIP Ultra / VIP Park / VIP Master / VIP Net / VIP Ultimate (Eterno).",
+        "• Beneficios variam conforme o plano: mais /homes, acesso remoto a PC e Cura (/pc, /heal),",
+        "  boosts de XP, caixas exclusivas e tags personalizadas.",
+        "• Apoie o servidor Cyan ou Orange mantendo o NetPixelmon online!"
+      ]
+    },
+    {
+      "id": "faq_duvidas",
+      "title": "Duvidas Frequentes (FAQ)",
+      "iconItem": "minecraft:writable_book",
+      "subtitle": "Respostas rapidas para iniciantes",
+      "lines": [
+        "1. Meu breed nao funciona, por que?",
+        "   Verifique se possuem o mesmo Egg Group (ou Ditto) e blocos do tipo correto no rancho.",
+        "2. Onde encontro tal Pokemon ou drop?",
+        "   Busque o nome na Wiki e abra as abas [Local] e [Drops] no Celular Rotom!",
+        "3. Precisa de ajuda da staff?",
+        "   Abra um ticket in-game ou no Discord oficial: discord.gg/netpixelmon"
+      ]
+    }
+  ]
+}

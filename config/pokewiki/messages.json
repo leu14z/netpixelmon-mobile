@@ -1,0 +1,20 @@
+{
+  "helpMessage": "§cUse: /wiki [pokemon] [forma]",
+  "notFoundMessage": "§cPokémon \u0027%pokemon%\u0027 não encontrado!",
+  "guiTitle": "Wiki: %pokemon%",
+  "tabStatsTitle": "§a§l-\u003e Perfil e Status Base",
+  "tabSpawnsTitle": "§a§l-\u003e Locais de Spawns",
+  "tabBreedingTitle": "§a§l-\u003e Cruzamento (Breeding)",
+  "tabMovesTitle": "§a§l-\u003e Golpes (Moveset)",
+  "tabEvolutionsTitle": "§a§l-\u003e Evoluções \u0026 Obtenção",
+  "tabStatsDesc": "§7Clique para ver HP, Attack, etc.",
+  "tabSpawnsDesc": "§7Clique para ver Biomas, Horários e Climas.",
+  "tabBreedingDesc": "§7Clique para ver Ovos, Rancho e Guia.",
+  "tabMovesDesc": "§7Clique para ver golpes aprendidos.",
+  "tabEvolutionsDesc": "§7Clique para ver linhagem e como obter.",
+  "formSelectorTitle": "§e§lForma: §f%form%",
+  "formSelectorDesc": "§7Clique para alternar para a próxima forma.",
+  "noNaturalSpawnText": "§cSem Spawn Natural",
+  "noNaturalSpawnDesc": "§7Este Pokémon não spawna na natureza.",
+  "noLevelUpMovesText": "§cSem Golpes por Level Up"
+}

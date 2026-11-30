@@ -1,0 +1,15 @@
+
+[screens]
+	multiplayerScreenModifierPatch = true
+	escapeMenuModifierPatch = true
+	serverConnectModifierPatch = true
+	worldLoadModifierPatch = true
+	mainMenuModifierPatch = true
+
+[discord]
+	forceDisableDiscordRpc = true
+
+[misc]
+	serverListPatch = true
+	pixelmonIconPatch = true
+

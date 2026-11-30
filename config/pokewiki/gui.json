@@ -1,0 +1,121 @@
+{
+  "pokemonSlot": 0,
+  "formSelectorSlot": 16,
+  "backgroundItem": "pixelmonmegas:menuspace",
+  "backgroundFallback": "pixelmonmegas:menuspace",
+  "dividerItem": "pixelmonmegas:menuspace",
+  "borderItem": "pixelmonmegas:menuspace",
+  "dividerSlots": [
+    1,
+    10,
+    19,
+    28,
+    37,
+    46
+  ],
+  "borderSlots": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    17,
+    26,
+    35,
+    44,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53
+  ],
+  "contentGridSlots": [
+    13,
+    14,
+    15,
+    16,
+    22,
+    23,
+    24,
+    25,
+    31,
+    32,
+    33,
+    34,
+    40,
+    41,
+    42,
+    43
+  ],
+  "tabs": {
+    "stats": {
+      "slot": 9,
+      "icon": "pixelmonmegas:perfil",
+      "fallback": "minecraft:book"
+    },
+    "spawns": {
+      "slot": 18,
+      "icon": "pixelmonmegas:buttonlocation",
+      "fallback": "minecraft:compass"
+    },
+    "breeding": {
+      "slot": 27,
+      "icon": "pixelmonmegas:egg",
+      "fallback": "minecraft:egg"
+    },
+    "moves": {
+      "slot": 36,
+      "icon": "pixelmonmegas:dex",
+      "fallback": "minecraft:writable_book"
+    },
+    "evolutions": {
+      "slot": 45,
+      "icon": "pixelmonmegas:tokenslarge",
+      "fallback": "minecraft:nether_star"
+    }
+  },
+  "statsPageSlots": {
+    "type1Slot": 12,
+    "type2Slot": 13,
+    "abilitiesSlot": 15,
+    "abilitiesItem": "minecraft:nether_star",
+    "hpSlot": 21,
+    "hpItem": "minecraft:red_dye",
+    "atkSlot": 23,
+    "atkItem": "minecraft:orange_dye",
+    "defSlot": 25,
+    "defItem": "minecraft:yellow_dye",
+    "spAtkSlot": 30,
+    "spAtkItem": "minecraft:blue_dye",
+    "spDefSlot": 32,
+    "spDefItem": "minecraft:green_dye",
+    "speedSlot": 34,
+    "speedItem": "minecraft:pink_dye",
+    "bstSlot": 41,
+    "bstItem": "pixelmonmegas:perfil"
+  },
+  "breedingPageSlots": {
+    "eggGroupsSlot": 12,
+    "eggGroupsItem": "minecraft:egg",
+    "eggStepsSlot": 13,
+    "eggStepsItem": "minecraft:coal",
+    "weightSlot": 14,
+    "weightItem": "minecraft:anvil",
+    "catchRateSlot": 15,
+    "catchRateItem": "minecraft:iron_bars",
+    "ranchBlocksSlot": 22,
+    "ranchBlocksItem": "minecraft:hay_block",
+    "breedingGuideSlot": 24,
+    "breedingGuideItem": "minecraft:writable_book",
+    "destinyKnotSlot": 31,
+    "destinyKnotItem": "minecraft:string",
+    "everstoneSlot": 32,
+    "everstoneItem": "minecraft:flint",
+    "powerItemsSlot": 33,
+    "powerItemsItem": "minecraft:iron_ingot"
+  }
+}
