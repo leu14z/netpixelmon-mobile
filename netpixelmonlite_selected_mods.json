@@ -10,10 +10,7 @@
     "jei-1.16.5-7.8.0.1009.jar",
     "journeymap-1.16.5-5.8.5p7.jar"
   ],
-  "added_mods": [
-    "xaerolib-forge-1.16.5-1.7.3.jar",
-    "xaerominimap-forge-1.16.5-26.6.0.jar"
-  ],
+  "added_mods": [],
   "enabled_mods": [
     "cloth-config-4.17.101-forge.jar",
     "deuf-1.16.5-1.1.jar",
@@ -53,12 +50,10 @@
     "randompatches-2.4.4-forge.jar",
     "saturn-0.0.3.jar",
     "smoothboot-1.16.4-1.2.2.jar",
-    "starlight-1.2.jar",
-    "xaerolib-forge-1.16.5-1.7.3.jar",
-    "xaerominimap-forge-1.16.5-26.6.0.jar"
+    "starlight-1.2.jar"
   ],
   "layers": {
-    "mods": "Desabilita JEI, JourneyMap (substituido por Xaero's Minimap com sprites nativos via NetPixelmonModoLite), Farsight e ChatHeads; mantem OptiFine, EntityCulling, FerriteCore, Saturn, Starlight, MemoryLeakFix, FastRender, DynamicFPS e NetPixelmonModoLite.",
+    "mods": "Desabilita JEI, JourneyMap, Xaero Minimap, Farsight e ChatHeads; mantem OptiFine, EntityCulling, FerriteCore, Saturn, Starlight, MemoryLeakFix, FastRender, DynamicFPS e NetPixelmonModoLite.",
     "options": "renderDistance=1, particles=2, ao=0, mipmapLevels=0, graphicsMode=0, animacoes OptiFine desligadas, ofFastRender=true, ofFastMath=true.",
     "pixelmon": "config/pixelmon/graphics.yml equivalente 1.16.5: global-sprite-toggle=false, emissive-textures-distance=32, render-distance-weight=1.0, only-show-attack-effects-to-battlers=true."
   }
