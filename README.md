@@ -1,6 +1,6 @@
 # NetPixelmon Mobile — Remote Assets & Config
 
-Arquivos carregados dinamicamente pelo launcher NetPixelmon Mobile sem precisar gerar um novo APK:
+Arquivos carregados dinamicamente pelo launcher NetPixelmon Mobile.
 
 - `banners.json`: Banner(s) exibido(s) na tela inicial acima do botão **JOGAR** (`assets/home/...`).
 - `loading.json`: Imagens (`assets/loading/...`) e frases/curiosidades exibidas na tela de carregamento ao iniciar o jogo.
