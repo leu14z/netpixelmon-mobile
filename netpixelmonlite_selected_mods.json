@@ -11,6 +11,7 @@
     "journeymap-1.16.5-5.8.5p7.jar"
   ],
   "added_mods": [
+    "xaerolib-forge-1.16.5-1.7.3.jar",
     "xaerominimap-forge-1.16.5-26.6.0.jar"
   ],
   "enabled_mods": [
@@ -53,6 +54,7 @@
     "saturn-0.0.3.jar",
     "smoothboot-1.16.4-1.2.2.jar",
     "starlight-1.2.jar",
+    "xaerolib-forge-1.16.5-1.7.3.jar",
     "xaerominimap-forge-1.16.5-26.6.0.jar"
   ],
   "layers": {
