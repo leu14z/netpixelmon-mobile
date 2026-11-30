@@ -1,0 +1,19 @@
+{
+  "slide_interval_ms": 4500,
+  "banners": [
+    "https://raw.githubusercontent.com/leu14z/netpixelmon-mobile/main/assets/loading/banner_1.jpg",
+    "https://raw.githubusercontent.com/leu14z/netpixelmon-mobile/main/assets/loading/banner_2.jpg",
+    "https://raw.githubusercontent.com/leu14z/netpixelmon-mobile/main/assets/loading/banner_3.jpg"
+  ],
+  "tips": [
+    "Precisa digitar comandos ou conversar no servidor? Use o botão CHAT no topo da tela.",
+    "Tem dúvidas ou quer participar de eventos? Entre no Discord oficial direto pelo ícone na tela inicial do launcher!",
+    "Fique de olho no chat e no minimapa: Pokémon Lendários e Bosses aparecem com avisos especiais pelo mundo!",
+    "Dica de desempenho: em celulares de 3 a 4 GB de RAM, manter a Escala da Resolução entre 40% e 55% deixa o jogo bem mais liso.",
+    "Antes de desafiar Ginásios e outros treinadores, confira o tipo e os ataques do seu time na Pokédex!",
+    "No NetPixelmon você pode capturar, treinar, chocar ovos e evoluir seu time completo diretamente do celular.",
+    "As Caixas Temáticas e skins exclusivas de Pokémon trazem visuais únicos que você não encontra no Pixelmon comum.",
+    "Você sabia? O NetPixelmon foi o primeiro a disponibilizar a Gen 9 completa!",
+    "Você sabia? O NetPixelmon foi o primeiro a colocar as Megas de Pokémon Legends: Z-A — e o primeiro a colocar todas!"
+  ]
+}

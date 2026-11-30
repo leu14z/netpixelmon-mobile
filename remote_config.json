@@ -1,0 +1,12 @@
+{
+  "links": {
+    "discord": "https://discord.gg/netpixelmon",
+    "tiktok": "https://www.tiktok.com/@netpixelmon",
+    "youtube": "https://www.youtube.com/@NetPixelmon",
+    "instagram": "https://www.instagram.com/netpixelmon",
+    "site": "https://netpixelmon.com.br"
+  },
+  "news": {
+    "url": "https://raw.githubusercontent.com/leu14z/netpixelmon-mobile/main/banners.json"
+  }
+}
