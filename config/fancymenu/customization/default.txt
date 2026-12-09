@@ -316,16 +316,16 @@ customization {
   orientation = mid-centered
   restartbackgroundanimations = true
   buttonaction = opengui;net.minecraft.client.gui.screen.WorldSelectionScreen%btnaction_splitter_fm%
-  backgroundhovered = config/fancymenu/assets/control2.png
+  backgroundhovered = config/fancymenu/assets/singleplayer2.png
   label = 
   loopbackgroundanimations = true
   hoverlabel = 
-  x = 145
-  width = 12
+  x = 80
+  width = 76
   action = addbutton
   actionid = 87aed9d4-4a46-40ff-9ecb-7bf7f635600c1788307560501
-  y = -105
-  backgroundnormal = config/fancymenu/assets/control1.png
-  height = 12
+  y = -106
+  backgroundnormal = config/fancymenu/assets/singleplayer1.png
+  height = 14
 }
 

@@ -13,6 +13,7 @@
   "added_mods": [],
   "enabled_mods": [
     "bosses-1.16.5-1.0.0.jar",
+    "ClientLib-0.13.1.jar",
     "cloth-config-4.17.101-forge.jar",
     "deuf-1.16.5-1.1.jar",
     "doespotatotick-1.16.5-4.0.2.jar",
@@ -44,6 +45,7 @@
     "pixelcringe-1.2.1+1.16.5.jar",
     "Pixelmon-1.16.5-9.1.13-universal.jar",
     "pixelnet-1.16.5.jar",
+    "pixeltutorial-1.0.0.jar",
     "PixelTweaks-1.10.6.jar",
     "pokeplush-1.0.0.jar",
     "pokewiki-1.0.0.jar",

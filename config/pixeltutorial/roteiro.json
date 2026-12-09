@@ -1,0 +1,119 @@
+{
+  "capitulo": "Guia NetPixelmon",
+  "iniciarNoLogin": true,
+  "passos": [
+    {
+      "id": "boas-vindas-kit",
+      "evento": "cmd:kits",
+      "tituloBanner": "BEM-VINDO AO NETPIXELMON",
+      "subtituloBanner": "Resgate seu Kit Inicial",
+      "tarefa": "Use /kits para pegar suas Pokebolas e itens iniciais.",
+      "comandoSugerido": "/kits",
+      "textoBotaoAcao": "Usar /kits",
+      "som": "pixeltutorial:item_get",
+      "guia": {
+        "personagem": "Guia NetPixelmon",
+        "falas": [
+          "Parabens pelo seu primeiro Pokemon! Agora vamos preparar voce para a jornada no servidor.",
+          "Antes de sair explorando, resgate seu kit inicial com Pokebolas usando /kits no chat (ou clique no botao acima)."
+        ]
+      }
+    },
+    {
+      "id": "comercio-lojas",
+      "evento": "dialogo_ok",
+      "tituloBanner": "COMERCIO E ECONOMIA",
+      "subtituloBanner": "Onde comprar e vender",
+      "tarefa": "Veja os comandos de loja e economia.",
+      "som": "pixeltutorial:select",
+      "guia": {
+        "personagem": "Guia NetPixelmon",
+        "falas": [
+          "Precisa de Pokebolas, doces ou itens? Use /warp loja para ir ate a loja oficial de NPCs.",
+          "Voce tambem pode visitar lojas de outros jogadores com /loja, e ganhar Money vendendo Pokemon ou itens com /vender, /sts e /gts."
+        ]
+      }
+    },
+    {
+      "id": "ir-explorar",
+      "evento": "cmd:mundos",
+      "tituloBanner": "MUNDOS DO SERVIDOR",
+      "subtituloBanner": "Va para o mundo Explorar",
+      "tarefa": "Use /mundos e escolha o mundo Explorar.",
+      "comandoSugerido": "/mundos",
+      "textoBotaoAcao": "Abrir /mundos",
+      "tipoDemo": "mundos",
+      "som": "pixeltutorial:teleport_generic",
+      "guia": {
+        "personagem": "Guia NetPixelmon",
+        "falas": [
+          "O servidor tem 4 mundos principais: Explorar (captura e mineracao), Fazenda (recursos), Paradoxo e Nether.",
+          "Use /mundos no chat (ou clique no botao) e entre no mundo Explorar para encontrar Pokemon selvagens!"
+        ]
+      }
+    },
+    {
+      "id": "capturar-pokemon",
+      "evento": "capturou_pokemon",
+      "tituloBanner": "PRIMEIRA CAPTURA",
+      "subtituloBanner": "Use as Pokebolas do seu kit",
+      "tarefa": "Encontre um Pokemon selvagem no Explorar e capture-o!",
+      "som": "pixeltutorial:select",
+      "guia": {
+        "personagem": "Guia NetPixelmon",
+        "falas": [
+          "Agora que voce ja sabe usar /kits e ir ao Explorar, entre em batalha com um Pokemon selvagem.",
+          "Enfraqueca-o se precisar e jogue uma Pokebola do seu kit para capturar seu novo parceiro!"
+        ]
+      }
+    },
+    {
+      "id": "claim-terreno",
+      "evento": "dialogo_ok",
+      "tituloBanner": "PROTECAO DE TERRENO",
+      "subtituloBanner": "Claim com a Pa de Ouro",
+      "tarefa": "Aprenda a proteger sua base com a Pa de Ouro.",
+      "tipoDemo": "claim",
+      "som": "pixeltutorial:purchase_successful",
+      "guia": {
+        "personagem": "Guia NetPixelmon",
+        "falas": [
+          "Quando for construir sua base no mundo normal, proteja ela usando a Pa de Ouro!",
+          "Clique com o botao direito em dois cantos opostos para demarcar o terreno. Para dar permissao a amigos, use /trust [nick] (e /untrust [nick] para remover)."
+        ]
+      }
+    },
+    {
+      "id": "marcar-home",
+      "evento": "cmd:sethome",
+      "tituloBanner": "SALVAR SUA CASA",
+      "subtituloBanner": "Comandos /sethome e /home",
+      "tarefa": "Use /sethome [nome] para marcar sua casa.",
+      "comandoSugerido": "/sethome casa",
+      "textoBotaoAcao": "Usar /sethome casa",
+      "som": "pixeltutorial:select",
+      "guia": {
+        "personagem": "Guia NetPixelmon",
+        "falas": [
+          "Para nunca se perder, marque sua casa digitando /sethome [nome] (ex: /sethome casa).",
+          "Depois disso, voce pode voltar de qualquer lugar usando /home [nome]!"
+        ]
+      }
+    },
+    {
+      "id": "resumo-final",
+      "evento": "dialogo_ok",
+      "tituloBanner": "TUTORIAL CONCLUIDO!",
+      "subtituloBanner": "Boa jornada no NetPixelmon",
+      "tarefa": "Feche a tela final para concluir.",
+      "som": "pixeltutorial:badge_fanfare",
+      "guia": {
+        "personagem": "Guia NetPixelmon",
+        "falas": [
+          "Tudo pronto! Nao esqueca das recompensas diarias em /daily, /dex, /calendario e do menu principal em /menu ou /spawn.",
+          "Nosso servidor reinicia todos os dias as 12:00 e 00:00 (Horario de Brasilia). Boa jornada!"
+        ]
+      }
+    }
+  ]
+}
