@@ -1,0 +1,190 @@
+[
+  {
+    "id": "cap1_falar_elfo",
+    "chapterId": "cap_1",
+    "title": "Procurando Pistas",
+    "description": "Encontre o Elfo Pippin perto da oficina de brinquedos.",
+    "giverNpcId": "papai_noel",
+    "turnInNpcId": "elfo_pippin",
+    "requiredQuestIds": [],
+    "autoComplete": false,
+    "objectives": [
+      {
+        "id": "falar_pippin",
+        "type": "TALK_NPC",
+        "description": "Encontre e converse com o Elfo Pippin",
+        "targetAmount": 1,
+        "targetNpcId": "elfo_pippin",
+        "battleLoseDialogueId": "",
+        "species": "",
+        "pokemonType": "",
+        "pokeball": "",
+        "minLevel": 0,
+        "shinyOnly": false,
+        "bossOnly": false,
+        "nature": "",
+        "minPerfectIvs": 0,
+        "breedMode": "ANY",
+        "rodType": "",
+        "consume": true,
+        "itemId": "",
+        "itemNameContains": ""
+      }
+    ],
+    "rewards": {
+      "pokedollars": 250,
+      "commands": [],
+      "items": [],
+      "pokemon": [],
+      "message": "&a&l[MissÃ£o ConcluÃ­da] &f%quest_title%"
+    },
+    "offerPages": [
+      "Ho ho ho, %player%! Estou em apuros...",
+      "Meus presentes sumiram esta noite! Acho que o Elfo Pippin perto da oficina viu quem passou por lÃ¡. VÃ¡ falar com ele!"
+    ],
+    "acceptLabel": "Aceitar MissÃ£o",
+    "inProgressPages": [
+      "Procure o Elfo Pippin perto da oficina e descubra o que ele viu!"
+    ],
+    "readyPages": [
+      "Ei, %player%! O Papai Noel te mandou? Eu vi pegadas geladas indo para o norte!"
+    ],
+    "completeLabel": "Concluir MissÃ£o",
+    "completedPages": [
+      "JÃ¡ conversamos sobre as pegadas. Agora precisamos de ajuda com os PokÃ©mon!"
+    ]
+  },
+  {
+    "id": "cap1_capturar_snorunt",
+    "chapterId": "cap_1",
+    "title": "Frio na Espinha",
+    "description": "Capture um Snorunt com Premier Ball e entregue para o Papai Noel.",
+    "giverNpcId": "elfo_pippin",
+    "turnInNpcId": "papai_noel",
+    "requiredQuestIds": [
+      "cap1_falar_elfo"
+    ],
+    "autoComplete": false,
+    "objectives": [
+      {
+        "id": "cap_snorunt",
+        "type": "CAPTURE_POKEMON",
+        "description": "Capturar 1 Snorunt usando Premier Ball",
+        "targetAmount": 1,
+        "targetNpcId": "",
+        "battleLoseDialogueId": "",
+        "species": "Snorunt",
+        "pokemonType": "",
+        "pokeball": "premier_ball",
+        "minLevel": 0,
+        "shinyOnly": false,
+        "bossOnly": false,
+        "nature": "",
+        "minPerfectIvs": 0,
+        "breedMode": "ANY",
+        "rodType": "",
+        "consume": true,
+        "itemId": "",
+        "itemNameContains": ""
+      },
+      {
+        "id": "entregar_gelo",
+        "type": "DELIVER_POKEMON",
+        "description": "Entregar 1 PokÃ©mon do tipo Gelo (Nv. 5+)",
+        "targetAmount": 1,
+        "targetNpcId": "",
+        "battleLoseDialogueId": "",
+        "species": "",
+        "pokemonType": "Ice",
+        "pokeball": "",
+        "minLevel": 5,
+        "shinyOnly": false,
+        "bossOnly": false,
+        "nature": "",
+        "minPerfectIvs": 0,
+        "breedMode": "ANY",
+        "rodType": "",
+        "consume": true,
+        "itemId": "",
+        "itemNameContains": ""
+      }
+    ],
+    "rewards": {
+      "pokedollars": 500,
+      "commands": [],
+      "items": [],
+      "pokemon": [],
+      "message": "&a&l[MissÃ£o ConcluÃ­da] &f%quest_title%"
+    },
+    "offerPages": [
+      "O rastro estÃ¡ congelando a entrada da vila!",
+      "Capture um Snorunt usando uma Premier Ball para estudarmos o gelo, e depois entregue um PokÃ©mon de Gelo ao Papai Noel."
+    ],
+    "acceptLabel": "Aceitar MissÃ£o",
+    "inProgressPages": [
+      "Lembre-se: capture o Snorunt com Premier Ball e leve ao Papai Noel."
+    ],
+    "readyPages": [
+      "Excelente trabalho, %player%! Isso vai nos ajudar muito."
+    ],
+    "completeLabel": "Concluir MissÃ£o",
+    "completedPages": [
+      "VocÃª completou minha tarefa com maestria!"
+    ]
+  },
+  {
+    "id": "cap2_batalha_ladrao",
+    "chapterId": "cap_2",
+    "title": "Acerto de Contas",
+    "description": "Encontre e derrote o LadrÃ£o da Neve em uma batalha PokÃ©mon!",
+    "giverNpcId": "papai_noel",
+    "turnInNpcId": "papai_noel",
+    "requiredQuestIds": [],
+    "autoComplete": false,
+    "objectives": [
+      {
+        "id": "vencer_ladrao",
+        "type": "BATTLE_NPC",
+        "description": "Derrotar o LadrÃ£o da Neve em batalha",
+        "targetAmount": 1,
+        "targetNpcId": "ladrao_gelado",
+        "battleLoseDialogueId": "",
+        "species": "",
+        "pokemonType": "",
+        "pokeball": "",
+        "minLevel": 0,
+        "shinyOnly": false,
+        "bossOnly": false,
+        "nature": "",
+        "minPerfectIvs": 0,
+        "breedMode": "ANY",
+        "rodType": "",
+        "consume": true,
+        "itemId": "",
+        "itemNameContains": ""
+      }
+    ],
+    "rewards": {
+      "pokedollars": 1500,
+      "commands": [],
+      "items": [],
+      "pokemon": [],
+      "message": "&a&l[MissÃ£o ConcluÃ­da] &f%quest_title%"
+    },
+    "offerPages": [
+      "Descobrimos quem foi! O LadrÃ£o da Neve fugiu para a montanha congelada.",
+      "Encontre-o, derrote seus PokÃ©mon e volte aqui para comemorarmos!"
+    ],
+    "acceptLabel": "Aceitar MissÃ£o",
+    "inProgressPages": [
+      "Encontre o LadrÃ£o da Neve na regiÃ£o gelada e venÃ§a a batalha contra ele."
+    ],
+    "readyPages": [
+      "VocÃª recuperou os presentes! O Natal estÃ¡ salvo!"
+    ],
+    "completeLabel": "Concluir MissÃ£o",
+    "completedPages": [
+      "HerÃ³i do Natal!"
+    ]
+  }
+]

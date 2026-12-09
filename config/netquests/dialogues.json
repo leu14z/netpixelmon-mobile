@@ -1,0 +1,41 @@
+[
+  {
+    "id": "noel_idle",
+    "pages": [
+      "Ho ho ho, %player%! Aproveite a vila de Natal!"
+    ],
+    "choices": [
+      {
+        "label": "AtÃ© logo",
+        "action": "CLOSE",
+        "style": "NEUTRAL"
+      }
+    ]
+  },
+  {
+    "id": "elfo_idle",
+    "pages": [
+      "Estou ocupadÃ­ssimo embrulhando presentes, %player%!"
+    ],
+    "choices": [
+      {
+        "label": "AtÃ© logo",
+        "action": "CLOSE",
+        "style": "NEUTRAL"
+      }
+    ]
+  },
+  {
+    "id": "ladrao_idle",
+    "pages": [
+      "Hmpf! NÃ£o tenho nada para conversar com vocÃª agora."
+    ],
+    "choices": [
+      {
+        "label": "AtÃ© logo",
+        "action": "CLOSE",
+        "style": "NEUTRAL"
+      }
+    ]
+  }
+]

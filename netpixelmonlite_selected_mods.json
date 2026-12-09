@@ -12,6 +12,7 @@
   ],
   "added_mods": [],
   "enabled_mods": [
+    "bosses-1.16.5-1.0.0.jar",
     "cloth-config-4.17.101-forge.jar",
     "deuf-1.16.5-1.1.jar",
     "doespotatotick-1.16.5-4.0.2.jar",
@@ -36,9 +37,9 @@
     "NetPixelmonMore-1.0.0.jar",
     "netpixelmonoffiline-1.0.0.jar",
     "NetPixelmonTweaks-1.16.5.jar",
+    "netquests-1.16.5-1.0.0.jar",
     "nochatlagforge-1.1.0-1.16.jar",
     "notenoughcrashes-4.1.4+1.16.5.jar",
-    "npcdialogue-1.0.jar",
     "OptiFine_1.16.5_HD_U_G7.jar",
     "pixelcringe-1.2.1+1.16.5.jar",
     "Pixelmon-1.16.5-9.1.13-universal.jar",
@@ -56,5 +57,6 @@
     "mods": "Desabilita JEI, JourneyMap, Xaero Minimap, Farsight e ChatHeads; mantem OptiFine, EntityCulling, FerriteCore, Saturn, Starlight, MemoryLeakFix, FastRender, DynamicFPS e NetPixelmonModoLite.",
     "options": "renderDistance=1, particles=2, ao=0, mipmapLevels=0, graphicsMode=0, animacoes OptiFine desligadas, ofFastRender=true, ofFastMath=true.",
     "pixelmon": "config/pixelmon/graphics.yml equivalente 1.16.5: global-sprite-toggle=false, emissive-textures-distance=32, render-distance-weight=1.0, only-show-attack-effects-to-battlers=true."
-  }
+  },
+  "source_modrinth_version": "2.3.3"
 }

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cap_1",
+    "order": 1,
+    "title": "CapÃ­tulo 1: O SumiÃ§o dos Presentes",
+    "description": "Investigue a vila natalina conversando com os ajudantes.",
+    "questIds": [
+      "cap1_falar_elfo",
+      "cap1_capturar_snorunt"
+    ],
+    "onCompleteCommands": [],
+    "onCompleteMessage": "&6&l[HistÃ³ria] &eVocÃª concluiu o CapÃ­tulo 1! O CapÃ­tulo 2 foi desbloqueado."
+  },
+  {
+    "id": "cap_2",
+    "order": 2,
+    "title": "CapÃ­tulo 2: A Trilha Gelada",
+    "description": "Encontre o LadrÃ£o da Neve e recupere o saco de presentes.",
+    "requiredChapterId": "cap_1",
+    "questIds": [
+      "cap2_batalha_ladrao"
+    ],
+    "onCompleteCommands": [],
+    "onCompleteMessage": "&6&l[HistÃ³ria] &eParabÃ©ns! VocÃª concluiu o CapÃ­tulo 2!"
+  }
+]

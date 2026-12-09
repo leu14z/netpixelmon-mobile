@@ -1,0 +1,48 @@
+{
+  "bossName": "&c&lKrampus, o Terror do Natal",
+  "baseHealth": 2500.0,
+  "healthPerExtraPlayer": 350.0,
+  "maxDamagePerHit": 120.0,
+  "moveSpeed": 0.31,
+  "enrageHpPercent": 0.4,
+  "swipeDamage": 12.0,
+  "slamDamage": 16.0,
+  "frostBoltDamage": 9.0,
+  "immortalHpThresholds": [
+    0.66,
+    0.33
+  ],
+  "immortalChargeTicks": 70,
+  "waveReleaseTick": 52,
+  "shockwaveRadius": 15.0,
+  "shockwaveDamage": 18.0,
+  "shockwaveKnockbackHorizontal": 3.2,
+  "shockwaveKnockbackVertical": 1.05,
+  "autoSpawnEnabled": true,
+  "spawnIntervalMinutes": 60,
+  "maxAliveMinutes": 10,
+  "minPlayersOnline": 1,
+  "arenaWorld": "minecraft:overworld",
+  "arenaX": 0.0,
+  "arenaY": 70.0,
+  "arenaZ": 0.0,
+  "arenaRadius": 30.0,
+  "hudRadius": 48.0,
+  "minParticipationDamage": 25.0,
+  "announceSpawn": "&c&l[BOSS DE NATAL] &fO temível &cKrampus &fapareceu na Arena! Derrotem ele na espada!",
+  "announceDespawn": "&e[BOSS DE NATAL] &7O Krampus desapareceu na nevasca por falta de desafiantes.",
+  "announceDefeat": "&a&l[BOSS DE NATAL] &fO &cKrampus &ffoi derrotado! &eTop 1: &b%top1% &7(%top1_dmg% dano)",
+  "top1Commands": [
+    "natal coins give %player% 150",
+    "give %player% minecraft:nether_star 1"
+  ],
+  "top2Commands": [
+    "natal coins give %player% 100"
+  ],
+  "top3Commands": [
+    "natal coins give %player% 75"
+  ],
+  "participationCommands": [
+    "natal coins give %player% 35"
+  ]
+}

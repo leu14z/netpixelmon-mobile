@@ -1,0 +1,38 @@
+[
+  {
+    "id": "papai_noel",
+    "displayName": "&c&lPapai Noel",
+    "skin": "Steve",
+    "modelType": "default",
+    "lookAtPlayer": true,
+    "showNametag": true,
+    "battleTeam": [],
+    "defaultDialogueId": "noel_idle",
+    "chapterDialogues": {}
+  },
+  {
+    "id": "elfo_pippin",
+    "displayName": "&aElfo Pippin",
+    "skin": "Steve",
+    "modelType": "slim",
+    "lookAtPlayer": true,
+    "showNametag": true,
+    "battleTeam": [],
+    "defaultDialogueId": "elfo_idle",
+    "chapterDialogues": {}
+  },
+  {
+    "id": "ladrao_gelado",
+    "displayName": "&bLadrÃ£o da Neve",
+    "skin": "Steve",
+    "modelType": "default",
+    "lookAtPlayer": true,
+    "showNametag": true,
+    "battleTeam": [
+      "Snorunt lvl:20",
+      "Delibird lvl:24"
+    ],
+    "defaultDialogueId": "ladrao_idle",
+    "chapterDialogues": {}
+  }
+]
