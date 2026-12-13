@@ -1,0 +1,22 @@
+{
+  "versao": 2,
+  "_ajuda": [
+    "Abas do chat do NetPixelmon FX. Depois de editar, saia e entre no servidor de novo.",
+    "nome: texto da aba. todas: true mostra todas as mensagens.",
+    "comecaCom: a mensagem (sem cores) comeca com um destes textos. contem: tem um destes textos.",
+    "regex: expressao regular (avancado). Maiusculas e minusculas nao importam em comecaCom e contem.",
+    "escrever: vai para a barra de digitar quando clica na aba (ex.: '/g ' e o jogador so digita a mensagem).",
+    "Se o escrever terminar com espaco, ele volta sozinho toda vez que abrir o chat com essa aba.",
+    "executar: true manda o escrever na hora, ao clicar (ex.: /gts abre o GTS direto).",
+    "prefixo: vai na frente da mensagem ao enviar, sem aparecer na barra (opcional).",
+    "Apague uma aba para ela sumir."
+  ],
+  "abas": [
+    { "nome": "ALL", "todas": true, "escrever": "" },
+    { "nome": "PM", "comecaCom": ["[Privado]", "[Mensagem]", "[Private]", "[Tell]", "[MP]"], "escrever": "/r " },
+    { "nome": "LOCAL", "comecaCom": ["[L]", "[Local]"], "escrever": "" },
+    { "nome": "GLOBAL", "comecaCom": ["[G]", "[Global]"], "escrever": "/g " },
+    { "nome": "MERCADO", "comecaCom": ["[Mercado]", "[M]"], "escrever": "/gts", "executar": false },
+    { "nome": "SAFARI", "comecaCom": ["[Safari]"], "escrever": "/safari", "executar": false }
+  ]
+}

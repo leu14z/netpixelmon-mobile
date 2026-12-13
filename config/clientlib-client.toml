@@ -1,0 +1,66 @@
+
+[efeitos]
+	#Liga/desliga todos os efeitos de pokébola deste mod.
+	ativado = true
+	#Quantidade de partículas. 0 = só o anel (mais leve), 1 = normal, 2 = máximo.
+	#Também respeita a opção Partículas do Minecraft (Todas/Reduzidas/Mínimas).
+	#Range: 0.0 ~ 2.0
+	intensidade = 1.0
+	#Efeito ao soltar o Pokémon da pokébola.
+	soltar = true
+	#Efeitos ao tentar capturar e ao capturar com sucesso.
+	captura = true
+	#Efeito ao recolher o Pokémon para a pokébola (silhueta vermelha encolhendo).
+	recolher = true
+	#Pokémon sai da pokébola pequeno e cresce até o tamanho normal, com brilho branco.
+	crescerAoSair = true
+	#Duração do crescimento, em ticks (20 = 1 segundo).
+	#Range: 4 ~ 40
+	duracaoCrescer = 12
+	#Sons de pokébola novos (abrir, voltar, fechar, acertar, balançar, escapar).
+	sonsNovos = true
+	#Distância máxima (em blocos) para desenhar os efeitos.
+	#Range: 8 ~ 128
+	distanciaMaxima = 48
+
+[pokebola]
+	#Mostra a pokébola em 3D na mão (no inventário continua o ícone 2D).
+	#Liga a opção do próprio Pixelmon (poke-balls3-d-in-hand) sem precisar editar o graphics.yml.
+	pokebola3dNaMao = true
+	#Ao voltar o Pokémon, a pokébola dele aparece na mão do treinador e o feixe sai dela.
+	pokebolaNaMaoAoVoltar = true
+
+[chat]
+	#Chat novo: fundo arredondado, mensagens deslizando, abas, copiar e cartão do Pokémon.
+	#Desligado = chat normal do Minecraft.
+	chatNovo = true
+	#Mensagem nova sobe deslizando e aparece suave.
+	animacao = true
+	#Fundo com cantos arredondados (desligado = cantos retos).
+	fundoArredondado = true
+	#Copiar mensagem: clique direito na linha ou no ícone à direita (com o chat aberto).
+	copiar = true
+	#Cartão bonito do Pokémon ao passar o mouse no [@poke] do LsPokeChat.
+	cartaoPokemon = true
+	#Abas embaixo do chat (ALL, PM, LOCAL, GLOBAL...). As abas ficam em config/clientlib-abas.json.
+	abas = true
+	#Emojis no chat: :nome: vira desenho (ex.: :fogo:, :kkk:, :pikachu:) e um botão de emojis no campo de digitar.
+	#Quem não tem o mod vê o texto :nome:.
+	emojis = true
+	#Ao digitar 3 letras do começo de um nick aparece a lista (com menos, aperte Tab); Tab completa. Não precisa de @.
+	sugerirNicks = true
+	#Quando alguém escreve o seu nick no chat: nick dourado, fundo dourado na linha e um som.
+	avisoMarcado = true
+
+[celular]
+	#No celular, o chat aberto sobe para o teclado não tampar; ao fechar, volta para o lugar.
+	#AUTO = só no celular. LIGADO = sempre (use se o celular não for percebido). DESLIGADO = nunca.
+	#Allowed Values: AUTO, LIGADO, DESLIGADO
+	subirChat = "AUTO"
+	#Altura do teclado do celular, em % da tela. A barra do chat fica encostada em cima dele.
+	#Dá para mudar dentro do jogo, nos botões + e - ao lado das abas (segure para ir mais rápido).
+	#Range: 20 ~ 80
+	tamanhoTeclado = 55
+	#Teste no PC: finge que é celular e mostra um teclado cinza no lugar do teclado de verdade.
+	testarNoPc = false
+
