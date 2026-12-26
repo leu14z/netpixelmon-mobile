@@ -12,7 +12,6 @@
   ],
   "added_mods": [],
   "enabled_mods": [
-    "bosses-1.16.5-1.0.0.jar",
     "ClientLib-0.15.1.jar",
     "cloth-config-4.17.101-forge.jar",
     "deuf-1.16.5-1.1.jar",
@@ -40,7 +39,6 @@
     "NetPixelmonMore-1.0.0.jar",
     "netpixelmonoffiline-1.0.0.jar",
     "NetPixelmonTweaks-1.16.5.jar",
-    "netquests-1.16.5-1.0.0.jar",
     "nochatlagforge-1.1.0-1.16.jar",
     "notenoughcrashes-4.1.4+1.16.5.jar",
     "OptiFine_1.16.5_HD_U_G7.jar",
