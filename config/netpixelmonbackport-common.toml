@@ -1,0 +1,23 @@
+
+[biomes]
+	#Habilita os biomas proprios (Cherry Grove, Mangrove Swamp, Pale Garden) nos mundos habilitados.
+	enableCustomBiomes = true
+	#Peso de geracao do bioma Cherry Grove no Overworld.
+	#Range: 0 ~ 50
+	cherryGroveWeight = 4
+	#Peso de geracao do bioma Mangrove Swamp no Overworld.
+	#Range: 0 ~ 50
+	mangroveSwampWeight = 4
+	#Peso de geracao do bioma Pale Garden no Overworld.
+	#Range: 0 ~ 50
+	paleGardenWeight = 3
+
+[worldgen]
+	#Habilita automaticamente biomas, arvores, minerios e cavernas do mod no Overworld em mundos solo (Singleplayer / LAN), sem precisar listar em enabledWorlds. Em servidor dedicado continua valendo apenas enabledWorlds.
+	enableInSingleplayer = true
+	#Lista de mundos onde biomas, arvores, minerios e cavernas do mod devem gerar em servidor dedicado (ex: ["mundo_novo"]). Lista vazia = nao gera em nenhum mundo no servidor dedicado.
+	enabledWorlds = []
+	#Injeta arvores novas (Cherry, Mangrove, Pale Oak) tambem nos biomas vanilla dos mundos habilitados.
+	enableVanillaBiomeInjection = true
+	#Gera Deepslate, Copper Ore, cavernas e blocos de Amethyst nos mundos habilitados.
+	enableUndergroundOres = true

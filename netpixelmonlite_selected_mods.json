@@ -38,6 +38,7 @@
     "NetPixelmonMore-1.0.0.jar",
     "netpixelmonoffiline-1.0.0.jar",
     "NetPixelmonTweaks-1.16.5.jar",
+    "netpixelmonvisual-1.0.1.jar",
     "nochatlagforge-1.1.0-1.16.jar",
     "notenoughcrashes-4.1.4+1.16.5.jar",
     "OptiFine_1.16.5_HD_U_G7.jar",
@@ -52,7 +53,9 @@
     "randompatches-2.4.4-forge.jar",
     "saturn-0.0.3.jar",
     "smoothboot-1.16.4-1.2.2.jar",
-    "starlight-1.2.jar"
+    "starlight-1.2.jar",
+    "xaerolib-forge-1.16.5-1.7.3.jar",
+    "xaerominimap-forge-1.16.5-26.6.0.jar"
   ],
   "layers": {
     "mods": "Desabilita JEI, JourneyMap, Xaero Minimap, Farsight e ChatHeads; mantem OptiFine, EntityCulling, FerriteCore, Saturn, Starlight, MemoryLeakFix, FastRender, DynamicFPS e NetPixelmonModoLite.",
